@@ -2,12 +2,11 @@
 
 Name:		perl-%{upstream_name}
 Version:	1.82
-Release:	1
-
+Release:	2
 Summary:	A simple starter kit for any module 
 License:	GPL+ or Artistic
 Group:		Development/Perl
-Url:		https://search.cpan.org/dist/%{upstream_name}/
+Url:		https://metacpan.org/dist/Module-Starter
 Source0:	ftp://ftp.perl.org/pub/CPAN/modules/by-module/Module/%{upstream_name}-%{version}.tar.gz
 
 BuildRequires:	make
